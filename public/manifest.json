@@ -1,0 +1,27 @@
+{
+  "name": "Jacket71 - IA Copilot para Cobrança",
+  "short_name": "Jacket71",
+  "description": "Plataforma SaaS Premium de IA Copilot Negociadora para Operações de Cobrança",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0A0A",
+  "theme_color": "#F5C400",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "business",
+    "finance",
+    "productivity"
+  ],
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "scope": "/",
+  "prefer_related_applications": false
+}

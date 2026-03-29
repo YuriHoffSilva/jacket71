@@ -1,0 +1,13 @@
+# Jacket71 - robots.txt
+
+User-agent: *
+Allow: /
+
+# Disallow admin routes
+Disallow: /login
+Disallow: /administracao
+Disallow: /auditoria
+Disallow: /configuracoes
+
+# Sitemap
+Sitemap: https://jacket71.com/sitemap.xml
